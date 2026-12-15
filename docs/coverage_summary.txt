@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.13, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/flaviu/Documents/MARPI_Projects/von-neumann-cpu
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-7.1.0
+collected 9 items
+
+tests/unit/test_alu.py ...                                               [ 33%]
+tests/unit/test_binary_word.py ...                                       [ 66%]
+tests/unit/test_logic_gates.py ...                                       [100%]
+
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.13.13-final-0 _______________
+
+Name                                 Stmts   Miss  Cover   Missing
+------------------------------------------------------------------
+src/maths_framework/__init__.py          0      0   100%
+src/maths_framework/alu.py             112      0   100%
+src/maths_framework/binary_word.py      87      0   100%
+src/maths_framework/exceptions.py        4      0   100%
+src/maths_framework/logic_gates.py      27      0   100%
+------------------------------------------------------------------
+TOTAL                                  230      0   100%
+Coverage HTML written to dir docs/coverage_report
+============================== 9 passed in 0.09s ===============================
