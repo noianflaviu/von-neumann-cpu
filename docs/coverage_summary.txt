@@ -4,10 +4,14 @@ rootdir: /Users/flaviu/Documents/MARPI_Projects/von-neumann-cpu
 configfile: pytest.ini
 testpaths: tests
 plugins: cov-7.1.0
-collected 9 items
+collected 17 items
 
-tests/unit/test_alu.py ...                                               [ 33%]
-tests/unit/test_binary_word.py ...                                       [ 66%]
+tests/integration/test_cpu_pipeline.py .                                 [  5%]
+tests/unit/test_alu.py ...                                               [ 23%]
+tests/unit/test_assembler.py ..                                          [ 35%]
+tests/unit/test_binary_word.py ...                                       [ 52%]
+tests/unit/test_cpu.py ...                                               [ 70%]
+tests/unit/test_isa.py ..                                                [ 82%]
 tests/unit/test_logic_gates.py ...                                       [100%]
 
 ================================ tests coverage ================================
@@ -20,7 +24,12 @@ src/maths_framework/alu.py             112      0   100%
 src/maths_framework/binary_word.py      87      0   100%
 src/maths_framework/exceptions.py        4      0   100%
 src/maths_framework/logic_gates.py      27      0   100%
+src/services/__init__.py                 0      0   100%
+src/services/assembler.py               81      0   100%
+src/services/cpu.py                    211      0   100%
+src/services/isa.py                     42      0   100%
+src/services/models.py                  40      0   100%
 ------------------------------------------------------------------
-TOTAL                                  230      0   100%
+TOTAL                                  604      0   100%
 Coverage HTML written to dir docs/coverage_report
-============================== 9 passed in 0.09s ===============================
+============================== 17 passed in 0.19s ==============================
